@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/geomap.tsx","./src/hooks/usegeostore.ts","./src/lib/storage.ts","./src/lib/utils.ts"],"version":"5.9.3"}
